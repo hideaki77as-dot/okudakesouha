@@ -1,0 +1,323 @@
+@charset "UTF-8";
+
+/* ==================================================
+    全体のベーススタイル
+   body
+   ================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  font-family: "Times New Roman", "Yu Mincho", "Hiragino Mincho ProN", "HGS明朝E", serif;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.skill-image {
+  display: block;
+  width: min(260px, 80vw);
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 16px;
+  margin: 24px auto 8px;
+  padding: 8px;
+  background-color: #f7f7f7;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.skill-name {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 24px;
+}
+
+/* ==================================================
+   ヘッダー関連
+   ロゴ、ナビゲーションのレイアウト
+   ================================================== */
+header {
+  padding: 10px 20px;
+  background-color: #000;
+}
+
+header .header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 20px;
+  border: 3px solid red;
+  border-radius: 14px;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.2vw, 1.8rem);
+}
+
+header .logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  min-height: 46px;
+}
+
+header .logo:hover {
+  border-color: aqua;
+}
+
+header .logo img {
+  display: block;
+  width: 110px;
+  height: 56px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+header nav ul {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  font-size: clamp(14px, 1.8vw, 20px);
+  font-weight: 400;
+  color: #000;
+  text-decoration: none;
+}
+
+.home-page header nav a {
+  font-size: clamp(20px, 2.4vw, 28px);
+}
+
+header nav a:hover {
+  color: aqua;
+}
+
+/* ==================================================
+   メインコンテンツ共通
+   ================================================== */
+main {
+  padding: 40px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+body.home-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
+.home-page .hiro-section {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+}
+
+.home-page .hiro-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ==================================================
+   ヒーローセクション
+   ================================================== */
+.hero{
+  color:black;
+  text-align:left;
+  height: 500px;
+  background-image: url(../IMG/スクリーンショット\ 2026-07-20\ 113529.png);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  
+  a{
+    display:grid;
+    place-items:center;
+    width: 50px;
+    height: 50px;
+    background-color: #a1d75a;
+    border-radius: 50%;
+    box-shadow: 0px 12px 20px rgb(0 0 0 / 0.1);
+    position:absolute;
+    left: 47%;
+    bottom: 0px;
+    translate:-50%, 50%;
+    img{
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
+
+/* =======================================================
+   ABOUT
+   見出しグループのスタイルを定義
+   ======================================================= */
+.main-section {
+  padding: 80px 0 100px;
+  scroll-margin-top: 120px;
+}
+
+.main-section .heading-group {
+  text-align: center;
+  margin: 0 0 60px;
+}
+
+.main-section .heading-group h2 {
+  color:#222;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.main-section .heading-group span {
+  color: #222;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-top: 10px;
+}
+
+.main-section .heading-group::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 4px;
+  background-color: #222;
+  border-radius: 4px;
+  margin: 30px auto 0;
+}
+
+.about .layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 60px;
+}
+
+.about h1 {
+  font-size: 100px;
+  font-weight: 1000;
+  margin-top: 40px;
+  color: gold;
+}
+
+.about .text h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.about .text p {
+  margin-top: 20px;
+}
+
+/* ============================================================
+   フッター
+   ロゴ、ナビゲーションのレイアウト
+   ==========================================================*/
+
+footer {
+  padding: 10px 20px;
+  background-color: #fff;
+}
+
+footer .header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 20px;
+  border: 3px solid red;
+  border-radius: 14px;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+footer h1 {
+  margin: 0;
+}
+
+footer .logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  min-height: 46px;
+}
+
+footer .logo:hover {
+  border-color: aqua;
+}
+
+footer .logo img {
+  display: block;
+  width: 110px;
+  height: 56px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+footer nav ul {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+footer nav a {
+  font-size: 20px;
+  font-weight: 400;
+  color: #333;
+  text-decoration: none;
+}
+
+footer nav a:hover {
+  color: aqua;
+}

@@ -1,0 +1,75 @@
+/* ============================================================
+   h2専門
+   p専用CSS
+==========================================================*/
+
+h2 {
+  text-align: center;
+  font-size: 30px;
+}
+
+p {
+  text-align: center;
+}
+
+.souha-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.souha-list li {
+  min-width: 0;
+  padding-bottom: 16px;
+  position: relative;
+}
+
+.souha-list li:nth-child(n + 4) {
+  padding-top: 16px;
+}
+
+.souha-list li:nth-child(n + 4):nth-child(3n + 1)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(300% + 32px);
+  border-top: 3px solid rgba(59, 130, 246, 0.25);
+}
+
+.souha-list li:nth-child(6n + 1)::before {
+  border-top-color: rgba(22, 163, 74, 0.25);
+}
+
+.souha-list li:nth-child(9n + 1)::before {
+  border-top-color: rgba(245, 158, 11, 0.25);
+}
+
+.souha-card {
+  position: relative;
+}
+
+.souha-card img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  object-position: center;
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 8px 44px;
+}
+
+.souha-card .name {
+  position: absolute;
+  right: 8px;
+  bottom: 10px;
+  left: 8px;
+  margin: 0;
+  font-weight: 700;
+}
