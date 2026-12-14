@@ -3,9 +3,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>souhahennsei</title>
+  <meta name="description" content="争覇戦の編成例と評価、必要素材を紹介します。">
+  <title>争覇戦編成一覧</title>
+
+  <link rel="stylesheet" href="../css/stylehtml.css">
+  <link rel="stylesheet" href="../css/hensei.css">
 </head>
-<body>
-  
+<body class="hensei-page">
+  <header>
+    <div class="header-inner">
+      <h1>
+        <a href="../index.html" class="logo">
+          <img src="../IMG/logo.jpg" alt="ホーム">
+        </a>
+        争覇戦編成一覧
+      </h1>
+      <nav aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="../index.html">ホーム</a></li>
+          <li><a href="souha.html">争覇戦ホーム</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hensei-main">
+    <section class="hensei-heading" aria-labelledby="page-title">
+      <p class="hensei-eyebrow"></p>
+      <h2 id="page-title">争覇編成一覧</h2>
+      <p>編成例・評価・必要素材をまとめています。</p>
+    </section>
+
+    <ul class="formation-list">
+      <li>
+        <article class="formation-card">
+          <div class="formation-card__topline">
+            <span class="formation-faction">玉鳳</span>
+            <div class="formation-grade">
+              <span>総合評価</span>
+              <strong>S</strong>
+            </div>
+          </div>
+
+          <div class="formation-card__body">
+            <div class="formation-gallery" aria-label="玉鳳編成の画像">
+              <button class="formation-image" type="button" data-preview-image>
+                <img src="../IMG/スクリーンショット 2026-12-14 141521.png" alt="玉鳳編成のキャラクター構成 1">
+                <span>タップして拡大</span>
+              </button>
+            </div>
+            <div class="formation-details">
+              <h3>玉鳳編成</h3>
+              <dl class="formation-ratings">
+                <div>
+                  <dt>侵攻</dt>
+                  <dd>優</dd>
+                </div>
+                <div>
+                  <dt>防衛</dt>
+                  <dd>最優</dd>
+                </div>
+                <div>
+                  <dt>作りやすさ</dt>
+                  <dd>やや優</dd>
+                </div>
+              </dl>
+
+              <h4>必要素材</h4>
+              <dl class="formation-costs">
+                <div>
+                  <dt>解放石</dt>
+                  <dd>4,150</dd>
+                </div>
+                <div>
+                  <dt>LG祝剣</dt>
+                  <dd>100本</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </article>
+      </li>
+    </ul>
+  </main>
+
+  <dialog class="formation-preview" id="formation-preview" aria-label="編成画像プレビュー">
+    <button class="formation-preview__close" type="button" data-preview-close aria-label="拡大画像を閉じる">閉じる</button>
+    <img src="" alt="">
+  </dialog>
+
+  <script src="../js/main.js" defer></script>
 </body>
 </html>
